@@ -4,6 +4,22 @@
 > **Project family:** [OS Apps](https://github.com/alvarovillalbaa#os-apps) · **Area:** iOS
 <!-- project-family:end -->
 
+## Agent coordination moved to Smart Agents
+
+The 21 December 2026 decision places new agent-completion work in
+[Smart Agents](https://github.com/alvarovillalbaa/smart-agents). Keep one hub
+for Claude, Codex, Hermes and OpenClaw. Its
+`docs/specs/completion-groups.md` tracks watches, macOS, Windows, LG webOS
+and Chrome new tabs. Conductor contributes the idea of freezing a group
+and waiting for confirmed outcomes. An estimate, elapsed timer or missing
+agent cannot confirm completion.
+
+Keep the native app, existing data and test history here as a reference.
+No iOS plans, backups, credentials or notification permissions move to the
+hub. Do not add a separate agent connector to the app. Validate new group
+behavior in Smart Agents with `npm test`, then check actual delivery on each
+target separately. The following sections describe the original iOS source.
+
 A native iOS coordinator for tasks that need to finish together. Define the
 tasks and their durations, choose a shared finish time, and Conductor works
 backward to show when each task should start.
