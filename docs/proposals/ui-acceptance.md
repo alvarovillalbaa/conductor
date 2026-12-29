@@ -3,7 +3,7 @@
 Original preparation: 31 October 2026. Current status: 11 November 2026.
 UI acceptance remains unmet. The [current-toolchain work](ui-current-toolchain.md)
 retains the later environment changes and actual editor-failure screenshot.
-The [fresh-install repair](../fixes/fresh-install-workspace.md) passed seven
+The [fresh-install repair](../fixes/2026/11-11/fresh-install-workspace.md) passed seven
 focused macOS file-store regressions, but its iOS case stopped during app launch
 before exercising the repaired screen. The original one-case assertions remain,
 with an added enabled-control check. No unchanged retry, longer timeout or weaker

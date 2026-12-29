@@ -34,7 +34,7 @@ This is not a released iOS application.
 
 On 11 November, the actual failure screenshot revealed that a fresh install
 entered recovery for its absent workspace file, disabling plan creation. The
-[file-store repair](docs/fixes/fresh-install-workspace.md) now confirms filesystem
+[file-store repair](docs/fixes/2026/11-11/fresh-install-workspace.md) now confirms filesystem
 absence before returning an empty workspace and preserves errors for existing
 paths. Seven focused storage regressions passed on macOS in CI. The subsequent
 iOS case failed during Xcode app launch before reaching the repaired screen;
@@ -121,7 +121,9 @@ its checked source rather than applying an older seal to this documentation edit
 - [App-icon source evidence](docs/results/2026/10-28/app-icon.md)
 - [App-icon compilation results](docs/results/2026/10-31/app-icon-build.md)
 - [UI acceptance status and source contract](docs/proposals/ui-acceptance.md)
-- [Fresh-install workspace repair and verification limits](docs/fixes/fresh-install-workspace.md)
+- [Fresh-install workspace repair and verification limits](docs/fixes/2026/11-11/fresh-install-workspace.md)
 
 This local app needs neither Vercel nor Supabase. Source publication does not
 establish working native delivery; the broader all-project goal remains active.
+
+[References](REFERENCES.md) · [Sources](SOURCES.md) · [Evidence limits](GAPS.md)
