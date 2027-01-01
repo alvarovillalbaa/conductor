@@ -24,6 +24,16 @@ A native iOS coordinator for tasks that need to finish together. Define the
 tasks and their durations, choose a shared finish time, and Conductor works
 backward to show when each task should start.
 
+**Try the scheduling idea from Conductor’s original iOS design.**
+
+[Download the native source ZIP](https://github.com/alvarovillalbaa/conductor/archive/refs/heads/main.zip) · [Offline exercise](docs/launch/index.html) · [Watch the 30-second walkthrough](docs/launch/demo.mp4) · [Five workflows](docs/launch/use-cases.md) · [Contribute](CONTRIBUTING.md) · [MIT](LICENSE)
+
+[![Conductor offline exercise showing how to work backwards from a shared deadline and check whether each task can start on time.](docs/launch/preview.png)](docs/launch/demo.mp4)
+
+**Try the example.** Download [index.html](docs/launch/index.html) using **Download raw file** and open it locally without an account or API key. Both the video and the interactive example show a browser exercise. It uses a fictional clock without starting tasks, delivering reminders or storing plans.
+
+**Source only.** With Xcode 15+, an iOS 17+ SDK and the storage checks satisfied, run `./script/check_native.sh ios-simulator` from the extracted source. This builds an unsigned generic target. It does not install an iOS app. See [development checks](#development-checks).
+
 **Initial native implementation. Forty core tests and an unsigned generic iOS
 Simulator build passed in approved CI. The full simulator journey, physical-device
 behavior, notifications and distribution remain unverified.**
